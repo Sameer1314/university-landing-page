@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Saint — University Landing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="#">
+          <img src="assets/slogo.jpg" alt="Saint logo" class="brand-logo" />
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+          <ul>
+            <li><a href="#">University</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Research</a></li>
+          </ul>
+        </nav>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg
+            class="nav-icon"
+            width="30"
+            height="24"
+            viewBox="0 0 30 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <line
+              class="l1"
+              x1="2"
+              y1="4"
+              x2="28"
+              y2="4"
+              stroke="#fff"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <line
+              class="l2"
+              x1="2"
+              y1="12"
+              x2="28"
+              y2="12"
+              stroke="#fff"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <line
+              class="l3"
+              x1="2"
+              y1="20"
+              x2="28"
+              y2="20"
+              stroke="#fff"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+    <nav id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-inner wrap">
+        <ul class="mobile-menu-list" role="menu">
+          <li role="none"><a role="menuitem" href="#">University</a></li>
+          <li role="none"><a role="menuitem" href="#">About</a></li>
+          <li role="none"><a role="menuitem" href="#">Research</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="assets/hero.jpg" alt="campus" class="hero-bg" />
+      <div class="hero-overlay"></div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <h1>Welcome to our new students</h1>
+          <p class="hero-lead">
+            World-class UK education, now in India with a new campus; Dedicated
+            to research, teaching and the extension of the University's mission
+            for public good.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#register"
+              >Connect with us <span class="arrow"> → </span></a
+            >
+          </div>
+        </div>
+        <div class="hero-empty"></div>
+      </div>
+
+      <div class="hero-scroll">⌄</div>
+    </section>
+
+    <!-- USP -->
+    <section class="usp wrap">
+      <h2 class="usp-title">USP of Mumbai campus</h2>
+      <div class="usp-grid">
+        <div class="usp-item">
+          <h3>UK Degree in India</h3>
+          <p>
+            Earn a globally respected University degree without leaving Mumbai
+          </p>
+        </div>
+        <div class="usp-item">
+          <h3>UK Degree in India</h3>
+          <p>
+            Earn a globally respected University degree without leaving Mumbai
+          </p>
+        </div>
+        <div class="usp-item">
+          <h3>UK Degree in India</h3>
+          <p>
+            Earn a globally respected University degree without leaving Mumbai
+          </p>
+        </div>
+        <div class="usp-item">
+          <h3>UK Degree in India</h3>
+          <p>
+            Earn a globally respected University degree without leaving Mumbai
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs block -->
+    <section class="programs-block">
+      <div class="wrap">
+        <h2 class="section-title">Undergraduate courses</h2>
+        <p class="muted">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+
+        <div class="program-cards">
+          <article class="prog-card">
+            <div class="prog-thumb"></div>
+            <div class="prog-meta">
+              <a class="prog-title" href="#">Economics (BSc)</a>
+              <div class="prog-info">
+                <strong>Academic year:</strong> 2026<br /><strong
+                  >Duration:</strong
+                >
+                3 Years
+              </div>
+            </div>
+          </article>
+
+          <article class="prog-card">
+            <div class="prog-thumb"></div>
+            <div class="prog-meta">
+              <a class="prog-title" href="#">Data Science (BSc)</a>
+              <div class="prog-info">
+                <strong>Academic year:</strong> 2026<br /><strong
+                  >Duration:</strong
+                >
+                3 Years
+              </div>
+            </div>
+          </article>
+
+          <article class="prog-card">
+            <div class="prog-thumb"></div>
+            <div class="prog-meta">
+              <a class="prog-title" href="#"
+                >Economics with Data Science (BSc)</a
+              >
+              <div class="prog-info">
+                <strong>Academic year:</strong> 2026<br /><strong
+                  >Duration:</strong
+                >
+                3 Years
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="carousel-dots">
+          <span class="dot active"></span><span class="dot"></span
+          ><span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration form -->
+    <section id="register" class="register-section">
+      <div class="wrap form-wrap">
+        <div class="form-card">
+          <div class="form-left">
+            <h2>Register your interest</h2>
+          </div>
+
+          <form id="interest-form" class="register-form" novalidate>
+            <!-- enquiry type -->
+            <div class="row full">
+              <label>
+                <span>I am enquiring as <span class="required">*</span></span>
+                <select name="enquiry" id="enquiry" required>
+                  <option value="">Please select</option>
+                  <option value="student">Student</option>
+                  <option value="parent">Parent</option>
+                  <option value="guardian">Guardian</option>
+                </select>
+                <small class="error" data-for="enquiry"></small>
+              </label>
+            </div>
+
+            <!-- grade & board -->
+            <div class="row">
+              <label>
+                <span>Grade <span class="required">*</span></span>
+                <select name="grade" id="grade" required>
+                  <option value="">Please select</option>
+                  <option>11</option>
+                  <option>12</option>
+                  <option>Other</option>
+                </select>
+                <small class="error" data-for="grade"></small>
+              </label>
+
+              <label>
+                <span>Board <span class="required">*</span></span>
+                <select name="board" id="board" required>
+                  <option value="">Please select</option>
+                  <option>CBSE</option>
+                  <option>State Board</option>
+                  <option>IB</option>
+                </select>
+                <small class="error" data-for="board"></small>
+              </label>
+            </div>
+
+            <!-- name -->
+            <div class="row">
+              <label>
+                <span>First name <span class="required">*</span></span>
+                <input type="text" id="firstName" name="firstName" required />
+                <small class="error" data-for="firstName"></small>
+              </label>
+
+              <label>
+                <span>Surname <span class="required">*</span></span>
+                <input type="text" id="surname" name="surname" required />
+                <small class="error" data-for="surname"></small>
+              </label>
+            </div>
+
+            <!-- country / city -->
+            <div class="row">
+              <label>
+                <span>Country <span class="required">*</span></span>
+                <select id="country" name="country" required>
+                  <option value="">Please select</option>
+                  <option>India</option>
+                  <option>Other</option>
+                </select>
+                <small class="error" data-for="country"></small>
+              </label>
+
+              <label>
+                <span>City <span class="required">*</span></span>
+                <input type="text" id="city" name="city" required />
+                <small class="error" data-for="city"></small>
+              </label>
+            </div>
+
+            <!-- phone / email -->
+            <div class="row">
+              <label>
+                <span>Phone number <span class="required">*</span></span>
+
+                <div class="phone-wrapper">
+                  <select
+                    class="country-select"
+                    aria-label="Country code"
+                    name="countryCode"
+                  >
+                    <option value="+91">🇮🇳 +91</option>
+                    <option value="+44">🇬🇧 +44</option>
+                    <option value="+1">🇺🇸 +1</option>
+                    <option value="+61">🇦🇺 +61</option>
+                  </select>
+
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="e.g. 9123456789"
+                    required
+                    maxlength="10"
+                    inputmode="tel"
+                  />
+                </div>
+
+                <small class="error" data-for="phone"></small>
+              </label>
+
+              <label>
+                <span>Email <span class="required">*</span></span>
+                <input type="email" id="email" name="email" required />
+                <small class="error" data-for="email"></small>
+              </label>
+            </div>
+
+            <!-- consent -->
+            <label class="consent">
+              <input type="checkbox" id="consent" name="consent" />
+              <span class="checkbox-ui" aria-hidden="true"></span>
+              <small>
+                Lorem ipsum dolor sit amet consectetur. Amet imperdiet augue
+                viverra hac est at nisi laoreet. Nunc mi ultrices viverra nunc.
+              </small>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn primary submit-btn">
+                Submit
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-left">
+          <img src="assets/slogo.jpg" alt="Saint logo" class="footer-logo" />
+          <div class="social">
+            <a href="#" class="social-btn" aria-label="X">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  fill="#212931"
+                />
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  stroke="#666666"
+                />
+                <path
+                  d="M20.1625 9.5H22.3687L17.55 15.0063L23.2187 22.5H18.7812L15.3031 17.9563L11.3281 22.5H9.11874L14.2719 16.6094L8.83749 9.5H13.3875L16.5281 13.6531L20.1625 9.5ZM19.3875 21.1812H20.6094L12.7219 10.75H11.4094L19.3875 21.1812Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  fill="#212931"
+                />
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  stroke="#666666"
+                />
+                <path
+                  d="M13.5 17.3531V24H17.125V17.3531H19.8281L20.3906 14.2969H17.125V13.2156C17.125 11.6 17.7594 10.9812 19.3969 10.9812C19.9062 10.9812 20.3156 10.9938 20.5531 11.0188V8.24688C20.1063 8.125 19.0125 8 18.3813 8C15.0406 8 13.5 9.57812 13.5 12.9812V14.2969H11.4375V17.3531H13.5Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube"
+              ><svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  fill="#212931"
+                />
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  stroke="#666666"
+                />
+                <path
+                  d="M24.1781 11.8781C23.9844 11.1375 23.4031 10.5562 22.6688 10.3594C21.3406 10 16.0031 10 16.0031 10C16.0031 10 10.6656 10 9.33437 10.3594C8.6 10.5562 8.02188 11.1375 7.825 11.8781C7.46875 13.2188 7.46875 16.0125 7.46875 16.0125C7.46875 16.0125 7.46875 18.8063 7.825 20.1469C8.02188 20.8844 8.6 21.4438 9.33437 21.6406C10.6656 22 16.0031 22 16.0031 22C16.0031 22 21.3406 22 22.6719 21.6406C23.4062 21.4438 23.9844 20.8844 24.1812 20.1469C24.5375 18.8063 24.5375 16.0125 24.5375 16.0125C24.5375 16.0125 24.5375 13.2188 24.1812 11.8781H24.1781ZM14.2563 18.55V13.475L18.7156 16.0125L14.2563 18.55Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="Tiktok"
+              ><svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  fill="#212931"
+                />
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  stroke="#666666"
+                />
+                <path
+                  d="M23.0156 14.5594C21.6406 14.5625 20.2969 14.1344 19.1781 13.3344V18.9187C19.1781 19.9531 18.8625 20.9625 18.2719 21.8125C17.6813 22.6625 16.8469 23.3125 15.8781 23.675C14.9094 24.0375 13.8531 24.0969 12.85 23.8406C11.8469 23.5844 10.9469 23.0312 10.2656 22.2531C9.58438 21.475 9.1625 20.5031 9.04688 19.475C8.93125 18.4469 9.1375 17.4094 9.62813 16.5C10.1188 15.5906 10.8781 14.8531 11.8031 14.3844C12.7281 13.9156 13.7687 13.7438 14.7937 13.8844V16.6938C14.325 16.5469 13.8219 16.55 13.3562 16.7063C12.8906 16.8625 12.4844 17.1625 12.2 17.5594C11.9156 17.9563 11.7625 18.4375 11.7656 18.9312C11.7687 19.425 11.9281 19.9 12.2188 20.2969C12.5094 20.6938 12.9187 20.9875 13.3875 21.1375C13.8562 21.2875 14.3594 21.2875 14.825 21.1344C15.2906 20.9812 15.7 20.6844 15.9875 20.2875C16.275 19.8906 16.4312 19.4094 16.4312 18.9187V8H19.1812C19.1781 8.23125 19.2 8.46562 19.2406 8.69375C19.3375 9.20312 19.5344 9.69062 19.825 10.1219C20.1156 10.5531 20.4906 10.9219 20.925 11.2031C21.5469 11.6125 22.275 11.8313 23.0187 11.8313V14.5625L23.0156 14.5594Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram"
+              ><svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  fill="#212931"
+                />
+                <path
+                  d="M4 0.5H28C29.933 0.5 31.5 2.067 31.5 4V28C31.5 29.933 29.933 31.5 28 31.5H4C2.067 31.5 0.5 29.933 0.5 28V4C0.5 2.067 2.067 0.5 4 0.5Z"
+                  stroke="#666666"
+                />
+                <path
+                  d="M16.0094 12.4063C14.025 12.4001 12.4125 14.0063 12.4062 15.9907C12.4 17.9751 14.0063 19.5876 15.9906 19.5938C17.975 19.6001 19.5875 17.9938 19.5938 16.0095C19.6 14.0251 17.9937 12.4126 16.0094 12.4063ZM15.9906 13.6688C17.2781 13.6626 18.325 14.7032 18.3313 15.9907C18.3375 17.2782 17.2969 18.3251 16.0094 18.3313C14.7219 18.3376 13.675 17.297 13.6687 16.0095C13.6625 14.722 14.7031 13.6751 15.9906 13.6688ZM18.9094 12.2595C18.9094 11.797 19.2844 11.422 19.7469 11.422C20.2094 11.422 20.5844 11.797 20.5844 12.2595C20.5844 12.722 20.2094 13.097 19.7469 13.097C19.2844 13.097 18.9094 12.722 18.9094 12.2595ZM22.9625 13.1095C22.9094 11.9876 22.6531 10.9938 21.8313 10.1751C21.0125 9.35635 20.0188 9.1001 18.8969 9.04385C17.7406 8.97822 14.275 8.97822 13.1188 9.04385C12 9.09697 11.0062 9.35322 10.1844 10.172C9.3625 10.9907 9.10938 11.9845 9.05312 13.1063C8.9875 14.2626 8.9875 17.7282 9.05312 18.8845C9.10625 20.0063 9.3625 21.0001 10.1844 21.8188C11.0062 22.6376 11.9969 22.8938 13.1188 22.9501C14.275 23.0157 17.7406 23.0157 18.8969 22.9501C20.0188 22.897 21.0125 22.6407 21.8313 21.8188C22.65 21.0001 22.9062 20.0063 22.9625 18.8845C23.0281 17.7282 23.0281 14.2657 22.9625 13.1095ZM21.4688 20.1251C21.225 20.7376 20.7531 21.2095 20.1375 21.4563C19.2156 21.822 17.0281 21.7376 16.0094 21.7376C14.9906 21.7376 12.8 21.8188 11.8812 21.4563C11.2687 21.2126 10.7969 20.7407 10.55 20.1251C10.1844 19.2032 10.2688 17.0157 10.2688 15.997C10.2688 14.9782 10.1875 12.7876 10.55 11.8688C10.7938 11.2563 11.2656 10.7845 11.8812 10.5376C12.8031 10.172 14.9906 10.2563 16.0094 10.2563C17.0281 10.2563 19.2188 10.1751 20.1375 10.5376C20.75 10.7813 21.2219 11.2532 21.4688 11.8688C21.8344 12.7907 21.75 14.9782 21.75 15.997C21.75 17.0157 21.8344 19.2063 21.4688 20.1251Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <nav class="footer-links">
+            <a href="#">Accessibility statements</a>
+            <a href="#">Privacy policy</a>
+            <a href="#">Cookie policy</a>
+          </nav>
+        </div>
+        <div class="back-to-top">
+          <div class="back-to-top">
+            <a href="#top" class="back-to-top-link">
+              <span aria-hidden="true">↑</span> Back to top</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
